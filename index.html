@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>kaidun1112 Startpage</title>
+	  <link rel="icon" href="filesys/favicon/helpFavicon.png" type="image/png">
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f0f0;
+            font-family: Arial, sans-serif;
+        }
+        .choice-container {
+            text-align: center;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        button {
+            margin: 10px;
+            padding: 10px 20px;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .enter {
+            background-color: #4CAF50;
+            color: white;
+        }
+        .close {
+            background-color: #f44336;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="choice-container">
+        <img href="filesys/favicon/homepage.png">
+        <h1>Welcome to the kaidun1112 Website!</h1>
+        <p>Would you like to enter the site or close this tab?</p>
+        <button class="enter" onclick="enterSite()">Enter Site</button>
+        <button class="close" onclick="closeTab()">Close Tab</button>
+    </div>
+
+    <script>
+        function enterSite() {
+            // Redirect to the main site
+            window.location.href = "enterNow.htm"; // Replace with your site URL
+        }
+
+        function closeTab() {
+            // Close the current tab
+            window.close();
+        }
+    </script>
+</body>
+</html>
